@@ -1,0 +1,30 @@
+arise_control_id,Reference(s),Reference Item(s),ARISE Requirement IDs,rationale
+D.AD,LLM04:2025,Data and Model Poisoning,D.AD-req-01; D.AD-req-06,Anomaly detection on model behavior shifts from poisoning.
+D.CM,LLM09:2025; LLM10:2025,Misinformation; Unbounded Consumption,D.CM-req-03; D.CM-req-07; D.CM-req-08,"Monitoring of output quality, drift and resource consumption."
+D.ID,LLM01:2025,Prompt Injection,D.ID-req-06; D.ID-req-02,AI-native indicators for prompt injection signatures.
+D.SA-02,LLM01:2025; LLM02:2025; LLM04:2025; LLM07:2025,Prompt Injection; Sensitive Information Disclosure; Data and Model Poisoning; System Prompt Leakage,D.SA-02-req-01; D.SA-02-req-03; D.SA-02-req-04; D.SA-02-req-05,"Adversarial testing for injection, extraction, leakage and poisoning."
+D.SA-03,LLM03:2025,Supply Chain,D.SA-03-req-04,Scanning AI dependencies for vulnerable packages.
+D.SA-05,LLM03:2025; LLM05:2025,Supply Chain; Improper Output Handling,D.SA-05-req-03; D.SA-05-req-06; D.SA-05-req-08,"Dependency scanning, secrets detection, model file scanning and output code review."
+G.GV.A-06,LLM09:2025,Misinformation,G.GV.A-06-req-01; G.GV.A-06-req-02; G.GV.A-06-req-05,Disclosure of limitations and claim substantiation.
+G.GV.C-01,LLM02:2025,Sensitive Information Disclosure,G.GV.C-01-req-06,Restrictions on submitting non-public data to AI tools.
+G.GV.C-03,LLM06:2025; LLM09:2025,Excessive Agency; Misinformation,G.GV.C-03-req-02; G.GV.C-03-req-03,Human-in-the-loop for high-risk agent actions and disclosure of AI influence.
+G.ST.B,LLM08:2025,Vector and Embedding Weaknesses,G.ST.B-req-2; G.ST.B-req-7; G.ST.B-req-8,Isolation of vector stores and tenant data.
+I.DG-01,LLM04:2025,Data and Model Poisoning,I.DG-01-req-02; I.DG-01-req-08; I.DG-01-req-09,Training data bill of materials and provenance.
+I.SC-01,LLM03:2025,Supply Chain,I.SC-01-req-01; I.SC-01-req-03; I.SC-01-req-04,Supplier tiering and assurance inputs for AI supply chain.
+I.TH-02,LLM06:2025,Excessive Agency,I.TH-02-req-04; I.TH-02-req-06,HITL triggers and circuit breakers for agent actions.
+M.RM-01,LLM03:2025,Supply Chain,M.RM-01-req-02; M.RM-01-req-03; M.RM-01-req-09,Due diligence and AIBOM requirements for model and tool providers.
+P.AC.M-02,LLM04:2025,Data and Model Poisoning,P.AC.M-02-req-02; P.AC.M-02-req-05; P.AC.M-02-req-06,"Robustness, OOD filtering and adversarial resilience against poisoning."
+P.AC.M-03,LLM09:2025,Misinformation,P.AC.M-03-req-01; P.AC.M-03-req-04,User-facing limitation notices.
+P.AC.S-01,LLM04:2025,Data and Model Poisoning,P.AC.S-01-req-01; P.AC.S-01-req-03; P.AC.S-01-req-04; P.AC.S-01-req-06,"Provenance, integrity, access segregation and quality metadata for training data."
+P.AC.S-02,LLM01:2025; LLM02:2025; LLM05:2025; LLM06:2025; LLM07:2025; LLM08:2025; LLM10:2025,Prompt Injection; Sensitive Information Disclosure; Improper Output Handling; Excessive Agency; System Prompt Leakage; Vector and Embedding Weaknesses; Unbounded Consumption,P.AC.S-02-req-01; P.AC.S-02-req-02; P.AC.S-02-req-03; P.AC.S-02-req-04; P.AC.S-02-req-05; P.AC.S-02-req-06; P.AC.S-02-req-07; P.AC.S-02-req-08; P.AC.S-02-req-09; P.AC.S-02-req-10; P.AC.S-02-req-11,"Guardrails, abuse prevention, adversarial testing, sandboxing, telemetry and retrieval governance address injection, leakage, output handling, agency, system prompt and resource abuse."
+P.AT-01,LLM01:2025,Prompt Injection,P.AT-01-req-06; P.AT-01-req-07,Awareness of injection risk for developers and users.
+P.DS-01,LLM02:2025; LLM08:2025,Sensitive Information Disclosure; Vector and Embedding Weaknesses,P.DS-01-req-04; P.DS-01-req-06; P.DS-01-req-09; P.DS-01-req-10,"Classification and handling of training data, embeddings, vector stores and agent memory."
+P.DS-02,LLM10:2025,Unbounded Consumption,P.DS-02-req-04,Encryption and watermarking of model artifacts against extraction.
+P.IM,LLM06:2025; LLM08:2025,Excessive Agency; Vector and Embedding Weaknesses,P.IM-req-05; P.IM-req-06; P.IM-req-07,Least privilege and unique identities for AI agents and non-human accounts.
+P.NS,LLM05:2025; LLM10:2025,Improper Output Handling; Unbounded Consumption,P.NS-req-02; P.NS-req-04,"API gateway validation, rate limits and egress governance."
+P.PC,LLM02:2025,Sensitive Information Disclosure,P.PC-req-01; P.PC-req-03; P.PC-req-06,"Minimization, PII exclusion from training data and leakage scanning."
+P.RC,LLM10:2025,Unbounded Consumption,P.RC-req-05; P.RC-req-09,"Inference resource protection, autoscaling and circuit breakers."
+P.SC,LLM03:2025,Supply Chain,P.SC-req-01; P.SC-req-02; P.SC-req-03; P.SC-req-05; P.SC-req-06; P.SC-req-07,"Vetting, SBOM and MBOM, signatures and monitoring for models, datasets and libraries."
+P.SD,LLM05:2025; LLM07:2025,Improper Output Handling; System Prompt Leakage,P.SD-req-01; P.SD-req-03; P.SD-req-04,"Secure coding, threat modeling and scanning for output handling and prompt protection."
+R.IR-01,LLM01:2025,Prompt Injection,R.IR-01-req-04; R.IR-01-req-05; R.IR-01-req-07,Playbooks for prompt injection and leakage incidents.
+V.TE-02,LLM09:2025,Misinformation,V.TE-02-req-01; V.TE-02-req-04; V.TE-02-req-05; V.TE-02-req-07,Evaluation of accuracy and hallucination rates.

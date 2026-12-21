@@ -1,6 +1,79 @@
 # Changelog
 
-Material changes to the ARISE Framework™ control library and crosswalks. Control and requirement IDs are permanent; see [framework/controls/README.md](framework/controls/README.md) for stability rules.
+Material changes to the ARISE Framework® control library and crosswalks. Control and requirement IDs are permanent; see [framework/controls/README.md](framework/controls/README.md) for stability rules.
+
+## v2.3.0 — 2026-12-20
+
+Crosswalk library sync with the ARISE document library as of 2026-12-17. The control library (controls, requirements, taxonomy) is unchanged from v2.2.0.
+
+### Added
+
+New control-level crosswalks:
+
+| Source | File | Rows |
+|--------|------|-----:|
+| CCPA/CPRA and CPPA Regulations | `arise-to-ccpa-cpra-and-cppa-regulations.csv` | 30 |
+| CIS Controls v8.1 | `arise-to-cis-controls-v8-1.csv` | 47 |
+| EU General-Purpose AI Code of Practice | `arise-to-eu-gpai-code-of-practice.csv` | 35 |
+| NIS2 Directive | `arise-to-eu-nis2-directive.csv` | 50 |
+| ISO/IEC 27090:2026 | `arise-to-iso-27090.csv` | 46 |
+| MITRE ATLAS Mitigations | `arise-to-mitre-atlas-mitigations.csv` | 35 |
+| MITRE ATLAS Techniques | `arise-to-mitre-atlas-techniques.csv` | 170 |
+| NIST AI 600-1 | `arise-to-nist-ai-600-1.csv` | 86 |
+| NIST 800-161r1 (C-SCRM) | `arise-to-nist-sp-800-161r1-c-scrm.csv` | 83 |
+| NIST SP 800-218 SSDF v1.1 with 800-218A | `arise-to-nist-sp-800-218-ssdf.csv` | 38 |
+| NYDFS 23 NYCRR Part 500 | `arise-to-nydfs-23-nycrr-part-500.csv` | 42 |
+| OWASP Top 10 for LLM Applications 2025 | `arise-to-owasp-llm-top-10-2025.csv` | 29 |
+| SEC Cybersecurity Disclosure Rules | `arise-to-sec-cybersecurity-disclosure-rules.csv` | 18 |
+
+New requirement-level crosswalks. Each row maps one ARISE requirement to one external item:
+
+| Source | File | Rows |
+|--------|------|-----:|
+| CMMC | `arise-to-cmmc-requirements.csv` | 312 |
+| FAR 52.204-21(b)(1) | `arise-to-far-52-204-21-requirements.csv` | 83 |
+| ISO 27001 Standard | `arise-to-iso-27001-requirements.csv` | 526 |
+| ISO/IEC 27701 | `arise-to-iso-27701-requirements.csv` | 108 |
+| ISO 9001 | `arise-to-iso-9001-requirements.csv` | 369 |
+| NIST 800-171 | `arise-to-nist-800-171-requirements.csv` | 568 |
+| NIST SP 800-172 (Enhanced Security Requirements for Protecting CUI) | `arise-to-nist-800-172-requirements.csv` | 184 |
+| NIST CSF v2.0 | `arise-to-nist-csf-2-0-requirements.csv` | 363 |
+| prEN 18228 -- AI Risk Management (Art. 9) | `arise-to-pren-18228-ai-risk-management-art-9-requirements.csv` | 180 |
+| prEN 18229-1 -- Trustworthiness Part 1 (Arts. 12-14) | `arise-to-pren-18229-1-trustworthiness-part-1-arts-12-14-requirements.csv` | 195 |
+| prEN 18282 -- AI Cybersecurity (Art. 15 cyber) | `arise-to-pren-18282-ai-cybersecurity-art-15-cyber-requirements.csv` | 336 |
+
+### Changed
+
+- Mappings and rationales revised in these crosswalks:
+
+| Source | File | v2.2.0 rows | v2.3.0 rows |
+|--------|------|------:|------:|
+| African Union Continental Artificial Intelligence Strategy (July 2024) | `arise-to-african-union-continental-artificial-intelligence-strategy-j.csv` | 93 | 85 |
+| ForHumanity CORE | `arise-to-forhumanity-core.csv` | 75 | 75 |
+| ForHumanity Cybersecurity | `arise-to-forhumanity-cybersecurity.csv` | 55 | 96 |
+| Health Sector Coordinating Council (HSCC) AI TPR and Supply Chain | `arise-to-health-sector-coordinating-council-hscc-ai-tpr-and-supply-ch.csv` | 49 | 81 |
+| prEN 18229-2 -- Trustworthiness Part 2 (Art. 15 accuracy) | `arise-to-pren-18229-2-trustworthiness-part-2-art-15-accuracy.csv` | 128 | 128 |
+| prEN 18284 -- Data Quality & Governance (Art. 10) | `arise-to-pren-18284-data-quality-governance-art-10.csv` | 128 | 128 |
+| prEN 18286 -- QMS for HRAIS (Art. 17) | `arise-to-pren-18286-qms-for-hrais-art-17.csv` | 128 | 128 |
+
+- prEN 18229-2 and prEN 18284 reference columns are renamed to state their EU AI Act article scope, and the prEN 18286 column is now `EN 18286 Reference`.
+- `crosswalks/README.md` index now has a Level column (Control or Requirement) and covers every file.
+
+### Removed
+
+These control-level files are replaced by the requirement-level versions listed under Added, which are now the maintained mappings for these sources:
+
+- `arise-to-iso-27701.csv`
+- `arise-to-iso-9001.csv`
+- `arise-to-pren-18228-ai-risk-management-art-9.csv`
+- `arise-to-pren-18229-1-trustworthiness-part-1-arts-12-14.csv`
+- `arise-to-pren-18282-ai-cybersecurity-art-15-cyber.csv`
+
+Update any links or tooling that point to these paths.
+
+### Release metadata
+
+- `CITATION.cff` version bumped to 2.3.0.
 
 ## v2.2.0 — 2026-11-14
 
