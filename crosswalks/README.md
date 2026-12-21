@@ -1,6 +1,6 @@
 # ARISE Crosswalks
 
-60 crosswalk files map ARISE Framework® controls to external frameworks, regulations, threat catalogs, and audit criteria. Most sources have one file; ISO/IEC 27001 and ISO/IEC 42001 have both a control-level and a requirement-level file. Each row links an ARISE control or requirement to the corresponding clause, article, control, or technique in the external source, usually with a mapping rationale.
+58 crosswalk files map ARISE Framework® controls to 60+ external frameworks, regulations, standards, threat catalogs, and audit criteria. Most sources have one file; ISO/IEC 27001 and ISO/IEC 42001 have both a control-level and a requirement-level file. Each row links an ARISE control or requirement to the corresponding clause, article, control, or technique in the external source, usually with a mapping rationale.
 
 These mappings indicate conceptual alignment; they are not certifications of compliance with any external standard. Evidence requirements and supplemental control guidance per mapping are available through Assessed Intelligence engagements and commercial licensing. External standards remain the property of their respective publishers; adopters must consult the authoritative source documents.
 
@@ -25,7 +25,6 @@ Control-level files map whole ARISE controls; some also list the supporting ARIS
 | CCPA/CPRA and CPPA Regulations | Framework | Control | `arise-to-ccpa-cpra-and-cppa-regulations.csv` | 30 |
 | CIS Controls v8.1 | Framework | Control | `arise-to-cis-controls-v8-1.csv` | 47 |
 | CMMC | Criteria | Requirement | `arise-to-cmmc-requirements.csv` | 312 |
-| Colorado AI Act | Regulation | Control | `arise-to-colorado-ai-act.csv` | 11 |
 | Colorado SB 26-189 | Regulation | Control | `arise-to-colorado-sb-26-189.csv` | 6 |
 | ETSI Standard - EN 304 223 - V2.1.1 | Framework | Control | `arise-to-etsi-standard-en-304-223-v2-1-1.csv` | 43 |
 | EU 2016/679 (GDPR) | Framework | Control | `arise-to-eu-2016-679-gdpr.csv` | 35 |
@@ -72,7 +71,6 @@ Control-level files map whole ARISE controls; some also list the supporting ARIS
 | prEN 18286 -- QMS for HRAIS (Art. 17) | Criteria | Control | `arise-to-pren-18286-qms-for-hrais-art-17.csv` | 128 |
 | SEC Cybersecurity Disclosure Rules | Regulation | Control | `arise-to-sec-cybersecurity-disclosure-rules.csv` | 18 |
 | Singapore Model AI Governance Framework | Framework | Control | `arise-to-singapore-model-ai-governance-framework.csv` | 16 |
-| Texas Responsible AI Governance Act (HB 2060 / TRAIGA) | Regulation | Control | `arise-to-texas-responsible-ai-governance-act-hb-2060-traiga.csv` | 7 |
 | TX TRAIGA - HB 149 | Regulation | Control | `arise-to-tx-traiga-hb-149.csv` | 7 |
 | US States AI Consciousness | Regulation | Control | `arise-to-us-states-ai-consciousness.csv` | 32 |
 | US States Deepfake & AI Harassment | Regulation | Control | `arise-to-us-states-deepfake-ai-harassment.csv` | 5 |

@@ -2,6 +2,18 @@
 
 Material changes to the ARISE Framework® control library and crosswalks. Control and requirement IDs are permanent; see [framework/controls/README.md](framework/controls/README.md) for stability rules.
 
+## v2.3.1 — 2026-12-21
+
+### Removed
+
+- `arise-to-colorado-ai-act.csv`: the Colorado AI Act (SB 24-205) was repealed. Colorado's obligations are now mapped in `arise-to-colorado-sb-26-189.csv`.
+- `arise-to-texas-responsible-ai-governance-act-hb-2060-traiga.csv`: this crosswalk was labeled HB 2060 but covered the Texas Responsible AI Governance Act, which was enacted as HB 149. It duplicated `arise-to-tx-traiga-hb-149.csv`, which remains the maintained TRAIGA crosswalk.
+
+### Changed
+
+- The crosswalk index and README now describe the library as 58 files covering 60+ external frameworks, regulations, standards, threat catalogs, and audit criteria. Several files cover more than one instrument, such as the multi-state AI law crosswalk and CCPA/CPRA with the CPPA regulations.
+- `CITATION.cff` version bumped to 2.3.1.
+
 ## v2.3.0 — 2026-12-20
 
 Crosswalk library sync with the ARISE document library as of 2026-12-17. The control library (controls, requirements, taxonomy) is unchanged from v2.2.0.

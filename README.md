@@ -26,7 +26,7 @@ The framework is organized into seven domains:
 ## What This Repository Contains
 
 - `framework/` — the public control library: 128 controls across seven domains with all 953 prioritized requirements published in full, plus the 38-node taxonomy that organizes them
-- `crosswalks/` — 60 crosswalk files mapping ARISE controls and requirements to external frameworks, regulations, threat catalogs, and audit criteria, including the EU AI Act, ISO/IEC 42001, ISO/IEC 27001, NIST AI RMF, NIST CSF 2.0, NIST SP 800-53 and 800-171, CMMC, MITRE ATLAS, OWASP Top 10 for LLM Applications, GDPR, NIS2, HIPAA, PCI DSS v4.0, and the CEN/CENELEC prEN 18xxx series
+- `crosswalks/` — 58 crosswalk files mapping ARISE controls and requirements to 60+ external frameworks, regulations, standards, threat catalogs, and audit criteria, including the EU AI Act, ISO/IEC 42001, ISO/IEC 27001, NIST AI RMF, NIST CSF 2.0, NIST SP 800-53 and 800-171, CMMC, MITRE ATLAS, OWASP Top 10 for LLM Applications, GDPR, NIS2, HIPAA, PCI DSS v4.0, and the CEN/CENELEC prEN 18xxx series
 - `docs/` — supporting documentation and methodology notes
 
 Implementation rationale, evidence requirements, and the annotated framework mappings behind each control are maintained by Assessed Intelligence and available through engagements and commercial licensing.
